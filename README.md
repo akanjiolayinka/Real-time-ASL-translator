@@ -26,7 +26,7 @@ pip install -r requirements.txt
 
 ### 2. Run Phases Sequentially
 
-**Phase 1 - Test Hand Tracking:**
+**Phase 1 - Test Hand Tracking:*
 ```powershell
 python phase1_hand_tracking/hand_tracker.py
 ```
