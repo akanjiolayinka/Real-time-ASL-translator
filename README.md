@@ -132,7 +132,7 @@ Real-time-ASL-translator/
 cap = cv2.VideoCapture(1)  # Try 1, 2, etc.
 ```
 
-**Low FPS:**
+**Low FPS:*
 - Reduce `max_num_hands` to 1
 - Lower `min_detection_confidence`
 
